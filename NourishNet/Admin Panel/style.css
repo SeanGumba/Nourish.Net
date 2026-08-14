@@ -1,0 +1,709 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body{
+  background: rgb(226, 226, 226);
+}
+nav{
+  position: sticky;
+  top: 0;
+  bottom: 0;
+  height: 100vh;
+  left: 0;
+  width: 90px; 
+  background: #fff;
+  overflow: hidden;
+  transition: 1s;
+}
+
+nav:hover{
+  width: 280px;
+  transition: 1s;
+}
+.logo{
+  text-align: center;
+  display: flex;
+  margin: 10px 0 0 10px;
+  padding-bottom: 3rem;
+}
+
+.logo img{
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+.logo span{
+  font-weight: bold;
+  padding-left: 15px;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+a{
+  position: relative;
+  width: 280px;
+  font-size: 14px;
+  color: rgb(85, 83, 83);
+  display: table;
+  padding: 10px;
+}
+nav .fas{
+  position: relative;
+  width: 70px;
+  height: 40px;
+  top: 20px;
+  font-size: 20px;
+  text-align: center;
+}
+.nav-item{
+  position: relative;
+  top: 12px;
+  margin-left: 10px;
+}
+a:hover{
+  background: #eee;
+}
+a:hover i{
+  color: #6c5ce7;
+  transition: 0.5s;
+}
+.logout{
+  position: absolute;
+  bottom: 0;
+}
+
+.container{
+  display: flex;
+}
+/* START OF Food Screening Section  */
+.main{
+  position: relative;
+  padding: 20px;
+  width: 100%;
+}
+.main-top {
+  display: flex;                  
+  flex-direction: column;        
+  align-items: center;          
+  justify-content: center;       
+}
+.main-top i{
+  position: absolute;
+  right: 0;
+  margin: 10px 30px;
+  color: rgb(110, 109, 109);
+  cursor: pointer;
+}
+
+.main-top .section-title {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 3rem;
+  position: relative; 
+  margin-bottom: 20px; 
+}
+
+.main-top  .section-title::after {
+  content: ''; 
+  display: block; 
+  width: 300px; 
+  height: 6px; 
+  background-color: #f3961c; 
+  position: absolute; 
+  left: 50%; 
+  transform: translateX(-50%); 
+  bottom: -8px;
+  border-radius: 10px; 
+}
+
+.screening{
+  margin-top: 20px;
+  text-transform: capitalize;
+}
+.screening-list{
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+  overflow-y: scroll;
+  max-height: 500px;
+  scrollbar-width: none;
+}
+
+.donation-list-title{
+  display: inline-block;
+  padding-right: 20px;
+}
+
+.searchbar {
+  display: inline-block;
+  border: 2px solid;
+  padding-left: 10px;
+}
+
+.search-icon {
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.table{
+  border-collapse: collapse;
+  margin: 25px 0;
+  font-size: 15px;
+  min-width: 100%;
+  overflow: hidden;
+  border-radius: 5px 5px 0 0;
+}
+table thead tr{
+  color: #fff;
+  background: #6c5ce7;
+  text-align: left;
+  font-weight: bold;
+}
+.table th,
+.table td{
+  padding: 12px 15px;
+}
+.table tbody tr{
+  border-bottom: 1px solid #ddd;
+}
+.table tbody tr:nth-of-type(odd){
+  background: #f3f3f3;
+}
+
+.table tbody tr:last-of-type{
+  border-bottom: 2px solid #6c5ce7;
+}
+
+.acceptrecievedbutton {
+  background: #6c5ce7;
+}
+
+.acceptrecievedbutton:hover{
+  background: #93a318;
+  cursor: pointer;
+}
+
+.rejectrecievedbutton {
+  background: #6c5ce7;
+}
+
+.rejectrecievedbutton:hover{
+  background: #93a318;
+  cursor: pointer;
+}
+
+.table {
+  width: 100%; 
+  border-collapse: collapse; 
+  overflow-x: auto;
+}
+
+.table th, .table td {
+  padding: 10px; 
+  text-align: left; 
+  border: 1px solid #ddd; 
+}
+
+@media screen and (max-width: 900px) {
+  .table {
+      display: block; 
+      overflow-x: auto; 
+      white-space: nowrap; 
+  }
+
+  .table thead {
+      display: none; 
+  }
+
+  .table tr {
+      display: block; 
+      margin-bottom: 15px; 
+  }
+
+  .table td {
+      display: flex; 
+      justify-content: space-between; 
+      padding-left: 50%; 
+      position: relative; 
+  }
+
+  .table td::before {
+      content: attr(data-label); 
+      position: absolute; 
+      left: 10px; 
+      width: 50%; 
+      padding-right: 10px; 
+      text-align: left; 
+      font-weight: bold; 
+  }
+}
+
+/*END OF Food Screening Section */
+
+
+
+
+/*START OF FOOD STOCK SECTION*/
+
+.food-stock-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.food-stock .section-title {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 3rem;
+  position: relative; 
+  margin-bottom: 20px;
+}
+
+.food-stock .section-title::after {
+  content: ''; 
+  display: block; 
+  width: 300px; 
+  height: 6px; 
+  background-color: #f3961c; 
+  position: absolute; 
+  left: 50%; 
+  transform: translateX(-50%); 
+  bottom: -8px; 
+  border-radius: 10px; 
+}
+
+.main .users{
+  display: flex;
+  width: 100%;
+}
+.users {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; 
+  justify-content: space-around;
+}
+.users .card{
+  width: 25%;
+  margin: 10px;
+  background: #fff;
+  text-align: center;
+  border: 3px solid black;   
+
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+}
+
+.users .card h1{
+  text-transform: uppercase;
+}
+.users .card p{
+  font-size: 12px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+.users table{
+  margin:  auto;
+}
+.users .per span{
+  padding: 15px;
+  border-radius: 10px;
+  background: rgb(223, 223, 223);
+}
+.users td{
+  font-size: 14px;
+  padding-right: 15px;
+}
+
+.card {
+  background-color: #f9f9f9; 
+  border: 2px solid #ccc;   
+  border-radius: 8px;      
+  padding: 20px;           
+  margin: 10px;             
+  text-align: center;       
+  transition: transform 0.3s; 
+}
+
+.card:hover {
+  transform: scale(1.05); 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+
+.card:nth-child(1) {
+  background-color: #ffcccb; 
+}
+
+.card:nth-child(2) {
+  background-color: #add8e6; 
+}
+
+.card:nth-child(3) {
+  background-color: #90ee90; 
+}
+
+.card:nth-child(4) {
+  background-color: #ffffe0; 
+}
+
+.card:nth-child(5) {
+  background-color: #e6e6fa; 
+}
+
+.card:nth-child(6) {
+  background-color: #ffe4e1; 
+}
+
+.card img {
+  width: 150px;
+  height: 200px;
+}
+
+.card h4 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 14px;
+  color: #666;
+}
+
+
+
+@media screen and (max-width: 900px) {
+  .card {
+    width: 45%; 
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .section-title, .heading6 {
+    font-size: 2rem; 
+  }
+}
+
+/*END OF Food stock section*/
+
+
+
+/* Food Donate section */
+.food-donate .container {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(90deg, white 80%, #6c5ce7 20%);
+}
+
+.food-donate .row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.food-donate .col-md-7 {
+  flex: 3;
+  
+}
+
+.food-donate .col-md-5 {
+  flex: 4;
+  margin-left: 300px;
+}
+
+.food-donate .heading6 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.heading6 {
+  font-size: 30px;
+  font-weight: bold;
+  margin-top: 70px;
+}
+
+.heading6 span {
+  color: #6c5ce7;
+}
+
+.food-donate p {
+  font-weight: bold;
+  font-size: 13px;
+  color: black;
+}
+
+
+#fooddonate-btn {
+  width: 200px;
+  height: 36px;
+  border: none;
+  background: #6c5ce7;
+  color: white;
+  font-weight: bold;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+#col {
+  width: 40%;
+  height: 56vh;
+  background: black;
+  margin-top: 78px;
+}
+
+.food-donate h2 {
+  color: white;
+  font-size: 25px;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+.food-donate #col p {
+  font-size: 15px;
+  color: white;
+  margin-left: 13px;
+  padding-top: 30px;
+}
+
+@media screen and (max-width: 766px) {
+  .food-donate .container {
+    background: white;
+  }
+
+  #col {
+    width: 100%;
+    background: #6c5ce7;
+  }
+
+  .food-donate {
+    height: 150vh;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .food-donate input {
+    width: 250px;
+  }
+}
+
+
+.dropdown-box {
+  border: 1px solid #ccc; 
+  padding: 10px;         
+  border-radius: 5px;     
+  background-color: #f9f9f9; 
+}
+
+.form-control {
+  width: 100%;            
+  border: none;           
+  outline: none;          
+  background: transparent; 
+}
+
+.food-donate .section-title {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 3rem;
+  position: relative; 
+  margin-bottom: 20px; 
+}
+
+.food-donate .section-title::after {
+  content: ''; 
+  display: block; 
+  width: 300px; 
+  height: 6px; 
+  background-color: #f3961c; 
+  position: absolute; 
+  left: 50%; 
+  transform: translateX(-50%); 
+  bottom: -8px; 
+  border-radius: 10px; 
+}
+/* END OF FOOD section*/
+
+/* START OF DONATE STATUS SECTION*/
+
+
+.donation-status{
+  margin-top: 20px;
+  text-transform: capitalize;
+}
+.donation-status-list{
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+  overflow-y: scroll;
+  max-height: 500px;
+  scrollbar-width: none;
+}
+.table{
+  border-collapse: collapse;
+  margin: 25px 0;
+  font-size: 15px;
+  min-width: 100%;
+  overflow: hidden;
+  border-radius: 5px 5px 0 0;
+}
+table thead tr{
+  color: #fff;
+  background: #6c5ce7;
+  text-align: left;
+  font-weight: bold;
+}
+.table th,
+.table td{
+  padding: 12px 15px;
+}
+.table tbody tr{
+  border-bottom: 1px solid #ddd;
+}
+.table tbody tr:nth-of-type(odd){
+  background: #f3f3f3;
+}
+
+.table tbody tr:last-of-type{
+  border-bottom: 2px solid #6c5ce7;
+}
+
+.clickable-icon {
+  font-size: 16px;
+  margin-right: 10px;
+  cursor: pointer;
+  color: #555; 
+}
+
+.clickable-icon.fa-check {
+  color: #28a745; 
+}
+
+.clickable-icon.fa-times {
+  color: #dc3545; 
+}
+.table {
+  width: 100%; 
+  border-collapse: collapse; 
+  overflow-x: auto;
+}
+
+.table th, .table td {
+  padding: 10px; 
+  text-align: left; 
+  border: 1px solid #ddd; 
+}
+
+@media screen and (max-width: 900px) {
+  .table {
+      display: block; 
+      overflow-x: auto; 
+      white-space: nowrap;
+  }
+
+  .table thead {
+      display: none; 
+  }
+
+  .table tr {
+      display: block; 
+      margin-bottom: 15px; 
+  }
+
+  .table td {
+      display: flex; 
+      justify-content: space-between; 
+      padding-left: 50%; 
+      position: relative; 
+  }
+
+  .table td::before {
+      content: attr(data-label); 
+      position: absolute; 
+      left: 10px; 
+      width: 50%; 
+      padding-right: 10px; 
+      text-align: left; 
+      font-weight: bold; 
+  }
+}
+
+.section-title {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 3rem;
+  position: relative; 
+  margin-bottom: 20px; 
+}
+.section-title::after {
+  content: ''; 
+  display: block; 
+  width: 300px; 
+  height: 6px; 
+  background-color: #f3961c; 
+  position: absolute; 
+  left: 50%; 
+  transform: translateX(-50%); 
+  bottom: -8px;
+  border-radius: 10px; 
+}
+
+.table button{
+  padding: 6px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid #007bff;
+}
+.table button:hover{
+  background: #007bff;
+  color: #fff;
+  transition: 0.5rem;
+}
+.statusDropdown {
+  padding: 8px 12px; 
+  font-size: 14px;     
+  width: 100%;         
+  max-width: 150px;    
+  border-radius: 5px;  
+  border: 1px solid #ddd;  
+  background-color: #f9f9f9;  
+  color: #333;        
+  transition: border-color 0.3s ease;  
+}
+
+.statusDropdown:hover {
+  border-color: #888;  
+}
+
+.statusDropdown:focus {
+  outline: none;               
+  border-color: #007bff;       
+  background-color: #e9f4fe;   
+}
+/* END OF DONATE STATUS SECTION
+
+
+
+
+
+

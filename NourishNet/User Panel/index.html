@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NourishNet</title>
+
+
+
+    <!-- Linking Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Linking Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css" crossorigin="">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    
+
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <link rel="stylesheet" href="indexstyle.css" />
+
+    
+    
+  </head>
+  <body>
+    <!-- Header / Navbar -->
+    <header>
+      <nav class="navbar">
+        <a href="#" class="nav-logo">
+          <img src="images/logo(cropped).png" alt="Nourish.Net Logo" class="logo-image">
+          <h2 class="logo-text">Nourish.Net</h2>
+        </a>
+
+        <ul class="nav-menu">
+          <button id="menu-close-button" class="fas fa-times"></button>
+
+          <li class="nav-item">
+            <a href="#" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#blogs" class="nav-link">Blogs</a>
+          </li>
+          <li class="nav-item">
+            <a href="#goals" class="nav-link">Goals</a>
+          </li>
+          <li class="nav-item">
+            <a href="#developers" class="nav-link">Developers</a>
+          </li>
+          <li class="nav-item">
+            <a href="#whydonate" class="nav-link">Why Donate</a>
+          </li>
+        </ul>
+
+        <button id="menu-open-button" class="fas fa-bars"></button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero section -->
+      <section class="hero-section">
+        <div class="section-content">
+          <div class="hero-details">
+            <h2 class="title">Fight the Hunger</h2>
+            <h3 class="subtitle">Together, We Can End Hunger - One Meal at a Time</h3>
+            <p class="description">Join us to fight hunger and feed hope, empowering communities through every food donation.</p>
+
+            <div class="buttons">
+              <a href="http://localhost:3000/Admin%20Panel/fdf.php" class="button order-now" target="_blank">Donate Now</a>
+              <button class="button whydonate" onclick="openModal()">Contact Us</button>
+            </div>
+          </div>
+          
+        </div>
+      </section>
+
+      <!-- About section -->
+      <section class="about-section" id="about">
+        <div class="section-content">
+          <div class="about-image-wrapper">
+            <img src="images/logo.png" alt="About" class="about-image" />
+          </div>
+          <div class="about-details">
+            <h2 class="section-title">About Us</h2>
+            <p class="text">Nourish.Net is dedicated to fighting hunger by connecting food donors with those in need, including communities impacted by natural disasters.
+
+              Our platform makes it easy to contribute, ensuring that every donation reaches vulnerable individuals and families.
+              
+              By connecting food donors with those in need, we strive to reduce food waste, ensure that no one goes hungry, and foster a spirit of generosity.
+              
+              Together, we can reduce food insecurity, support disaster relief, and create a brighter, hunger-free future.</p>
+          
+          </div>
+        </div>
+      </section>
+
+      <!-- Blogs section -->
+      <section class="blogs-section" id="blogs">
+        <h2 class="section-title">Our Blogs</h2>
+        <div class="container swiper">
+          <div class ="card-wrapper">
+            <ul class="card-list swiper-wrapper">
+              <li class="card-item swiper-slide">
+                <a href="https://philippines.licas.news/2021/12/07/survey-shows-hunger-rate-among-filipino-families-falls/" class="card-link" target="_blank">
+                  <img src="images/malnutrition.jpg" alt="Card Image" 
+                  class="card-image">
+                  <p class="badge LicasNews"> Licas.News</p>
+                  <h2 class="card-title"> The latest national Social Weather Survey of pollster Social Weather Stations noted that an estimated 2.5 million people experienced involuntary hunger..</h2>
+                  <button class="card-button 
+                  material-symbols-outlined"> arrow_forward</button>
+                  
+                </a>
+              </li>
+
+              <li class="card-item swiper-slide">
+                <a href="https://worldofbuzz.com/poor-people-in-the-philippines-live-off-pagpag-a-dish-made-from-meat-found-at-dumpsites/" class="card-link" target="_blank">
+                  <img src="images/pagpag.jpg" alt="Card Image" 
+                  class="card-image">
+                  <p class="badge WorldofBuzz"> World of Buzz</p>
+                  <h2 class="card-title">With food prices rising relentlessly, Manila’s poorest residents are increasingly resorting to eating “pagpag”.  Pagpag is described as an essential dish for poorest.</h2>
+                  <button class="card-button 
+                  material-symbols-outlined"> arrow_forward</button>
+                </a>
+              </li>
+
+             
+              <li class="card-item swiper-slide">
+                <a href="https://www.asianews.it/news-en/Philippine-Church-gears-up-again-to-fight-child-malnutrition-at-Lent-60193.html" class="card-link" target="_blank">
+                  <img src="images/ngo.jpeg" alt="Card Image" 
+                  class="card-image">
+                  <p class="badge AsianNews"> AsianNews</p>
+                  <h2 class="card-title"> Several Philippine dioceses have started the "Fast to Feed" campaign during Lent to help hungry and malnourished children with the “Pondo ng Pinoy”.</h2>
+                  <button class="card-button 
+                  material-symbols-outlined"> arrow_forward</button>
+                </a>
+              </li>
+
+              <li class="card-item swiper-slide">
+                <a href="https://www.philstar.com/headlines/2024/01/25/2328463/deped-expands-feeding-program-120-days-full-school-year" class="card-link" target="_blank">
+                  <img src="images/feedingprogram.jpg" alt="Card Image" 
+                  class="card-image">
+                  <p class="badge PhilStar"> PhilStar</p>
+                  <h2 class="card-title"> DepEd will expand its school-based feeding program next school year, providing free meals to students for the entire academic calendar next year.</h2>
+                  <button class="card-button 
+                  material-symbols-outlined"> arrow_forward</button>
+                </a>
+              </li>
+
+              
+
+              <li class="card-item swiper-slide">
+                <a href="https://www.grab.com/ph/press/others/grabbayanihan-typhoon-carina-relief-operations/" class="card-link" target="_blank">
+                  <img src="images/grab.jpg" alt="Card Image" 
+                  class="card-image">
+                  <p class="badge GrabPH"> Grab PH</p>
+                  <h2 class="card-title"> Two of the Philippines’ largest fast-food chains and the Philippine Red Cross team up with Grab Philippines to make recovery easier for Typhoon Carina victims. </h2>
+                  <button class="card-button 
+                  material-symbols-outlined"> arrow_forward</button>
+                </a>
+              </li>
+
+            </ul>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-slide-button swiper-button-prev"></div>
+            <div class="swiper-slide-button swiper-button-next"></div>
+
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Our Goals -->
+      <section class="goals-section" id="goals">
+        <h2 class="section-title">Our Goals</h2>
+        <div class="section-content">
+          <div class="slider-container swiper">
+            <div class="slider-wrapper">
+              <ul class="goals-list swiper-wrapper">
+                <li class="goals swiper-slide">
+                  <img src="images/zerohunger.svg" alt="User" class="user-image" />
+                  <h3 class="name">Zero Hunger</h3>
+                  <i class="feedback">"NourishNet is committed to reducing food scarcity by ensuring surplus food is redirected to those in need, 
+                    contributing to food security and improved nutrition in local communities."</i>
+                </li>
+                <li class="goals swiper-slide">
+                  <img src="images/awareness.svg" alt="User" class="user-image" />
+                  <h3 class="name">Raising Awareness</h3>
+                  <i class="feedback">"Through education and engagement, 
+                    NourishNet aims to raise awareness about the realities of food insecurity, encouraging people to take action and make a difference."</i>
+                </li>
+                <li class="goals swiper-slide">
+                  <img src="images/partnership.svg" alt="User" class="user-image" />
+                  <h3 class="name">Partnerships for the Goals</h3>
+
+                  <i class="feedback">"Through collaboration with donors, NourishNet fosters partnerships that drive collective action towards ending hunger and achieving sustainable development"</i>
+                </li>
+                <li class="goals swiper-slide">
+                  <img src="images/reducewaste.svg" alt="User" class="user-image" />
+                  <h3 class="name">Reducing Food Waste</h3>
+
+                  <i class="feedback">"NourishNet aims to significantly reduce food waste by offering a streamlined platform that makes 
+                    it easy for individuals and businesses to donate surplus food, ensuring it doesn't go to waste"</i>
+                </li>
+                
+                <li class="goals swiper-slide">
+                  <img src="images/solidarity.svg" alt="User" class="user-image" />
+                  <h3 class="name">Promoting Social Responsibility</h3>
+
+                  <i class="feedback">"By making food donation simple and accessible, NourishNet promotes social responsibility, 
+                    inspiring others to contribute to a more equitable and sustainable world."</i>
+                </li>
+
+                <li class="goals swiper-slide">
+                  <img src="images/community.svg" alt="User" class="user-image" />
+                  <h3 class="name">Building Stronger Communities</h3>
+
+                  <i class="feedback">" NourishNet fosters connections between local donors and community organizations, creating a support network that empowers people to take action in their own neighborhoods"</i>
+                </li>
+              </ul>
+
+              <div class="swiper-pagination"></div>
+              <div class="swiper-slide-button swiper-button-prev"></div>
+              <div class="swiper-slide-button swiper-button-next"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Developerss -->
+      <section class="developers-section" id="developers">
+        <h1 class="section-title">Developers</h1>
+        <div class="review_box">
+          <div class="review_card">
+
+            <div class="review_profile">
+              <img src="images/Sean.jpg">
+            </div>
+
+            <div class="review_text">
+              <h2 class="name">Sean Angelo B. Gumba</h2>
+              <h6 class="course"> BSIT - Major in Network Technology</h4>
+              <div class="review_social">
+                
+                <div class="icon-container">
+                  <a href="https://www.facebook.com/seanangelo.gumba" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-facebook-f"></i>
+                  </a>
+                  <a href="https://www.linkedin.com/in/sean-angelo-gumba-85b59627b/" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+              </div>       
+            </div>
+              <p>
+                This developer specializes in transforming design concepts into interactive web pages with HTML, CSS, and JavaScript, prioritizing both 
+                aesthetics and performance. By leveraging JavaScript for enhanced interactivity, they collaborate closely with designers to deliver a robust 
+                final product.                
+              </p>
+
+          </div>
+
+      </div>
+
+      <div class="review_card">
+
+          <div class="review_profile">
+              <img src="images/harvey.jpg">
+          </div>
+
+          <div class="review_text">
+              <h2 class="name">Jhun Harvey U. Cueto</h2>
+              <h6 class="course"> BSIT - Major in Network Technology</h6>
+              <div class="review_social">    
+                <div class="icon-container">
+                  <a href="https://www.facebook.com/jhunharvey.cueto" target="_blank" rel="noopener noreferrer">
+                      <i class="fa-brands fa-facebook-f"></i>
+                  </a>
+              </div> 
+              </div>
+
+              <p>
+                The backend developer is responsible for building and maintaining the server-side architecture using PHP and managing data with 
+                a MySQL database. Their expertise ensures efficient data retrieval and secure management, enabling seamless integration with the 
+                frontend application.
+                 
+              </p>
+
+          </div>
+
+      </div>
+
+      <div class="review_card">
+
+          <div class="review_profile">
+              <img src="images/Bien.jpg">
+          </div>
+
+          <div class="review_text">
+              <h2 class="name">Timoteo Bien D. Mendoza</h2>
+              <h6 class="course"> BSIT - Major in Network Technology</h6>
+              <div class="review_social">
+                <div class="icon-container">
+                  <a href="https://www.facebook.com/timmmmmmmmmmmmmmmmmmmmmmmmmm23" target="_blank" rel="noopener noreferrer">
+                      <i class="fa-brands fa-facebook-f"></i>
+                  </a>
+              </div>                  
+              </div>
+
+              <p>
+                This developer specializes in crafting intuitive and visually 
+                appealing interfaces using HTML, CSS, and JavaScript, ensuring that designs are responsive and user-friendly across devices.
+                 Their strong focus on usability enhances the overall user experience, making the website both attractive and functional. 
+              </p>
+
+          </div>
+
+      </div>
+
+
+  </div>
+
+
+      </section>
+
+      <!-- Why Donate section -->
+      <section class="whydonate-section" id="whydonate">
+        <div class="section-content">
+
+          <div class="whydonate-section-details">
+            <h2 class="section-title">Why Donate?</h2>
+            <p class="text">By partnering with food donors, the organization ensures that surplus food is redirected to individuals and families in need, particularly in communities affected by natural disasters. This act of giving not only supports those facing food insecurity but also fosters a sense of community and generosity among donors. Moreover, contributions help Nourish.Net create a more sustainable food system, where every donation counts towards alleviating hunger. Ultimately, supporting this organization allows individuals to make a tangible difference in the lives of vulnerable populations while promoting compassion and solidarity.</p>
+          </div>
+          <div class="whydonate-section-image-wrapper">
+            <img src="images/Food waste, postharvest losses where millions remain hungry _ BusinessMirror.jpg" alt="About" class="whydonate-section-image" />
+          </div>
+        </div>
+      </section>
+      
+      
+    <!-- Why Donate section -->
+
+  <!-- Modal Box -->
+<div id="donationModal" class="modal">
+  <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div class="icon-container">
+          <i class="fas fa-info-circle"></i> <!-- Question mark icon -->
+      </div>
+      <h1>Contact Information</h1><br>
+      <p>If you have any questions or need assistance, feel free to reach out to us:</p>
+    
+    <ul>
+      <li><strong>Email:</strong> nourishneta@gmail.com </li>
+      <li><strong>Phone:</strong> +63 931 543 6231</li>
+      <li><strong>Address:</strong> Neptune St., Batangas City, Philippines</li>
+    </ul>
+
+    <p>We are here to assist you with any inquiries or concerns!</p>
+  </div>
+</div>
+
+
+  
+
+
+
+      <!-- Footer section -->
+      <footer class="footer-section">
+        <div class="section-content">
+          <p class="copyright-text">© 2024 NourishNet Website</p>
+
+          
+
+          <p class="policy-text">
+            <a href="https://batstateu.edu.ph/" class="policy-link" target="_blank">Batangas State University</a>
+            <span class="separator">•</span>
+            <a href="https://batstateu.edu.ph/" class="policy-link" target="_blank" >Alangilan Campus</a>
+          </p>
+        </div>
+      </footer>
+    </main>
+
+    
+    
+    <!-- Linking Swiper script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Linking custom script -->
+    <script src="indexscript.js"></script>
+
+  </body>
+</html>
