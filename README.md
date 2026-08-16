@@ -1,2 +1,2 @@
 # Nourish.Net
-Food Donation Management System for managing food donations, inventory, requests, and donation activities.
+Food Donation Management System for managing food donations, inventory, requests, and donation activities. A responsive full-stack food donation management system built with PHP, MySQL, HTML, CSS, and JavaScript, featuring donor submission, pickup scheduling, donation screening, food inventory management, request tracking, and administrative tools through dedicated public and administrative interfaces. 
